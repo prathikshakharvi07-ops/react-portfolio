@@ -25,13 +25,22 @@ githubUrl: '#'
 },
 {
 id: 3,
-title: 'Todo Manager',
-description: 'Kanban task board',
-longDesc: 'A full-featured task manager with columns and drag-and-drop support.',
-tech: ['JavaScript', 'HTML'],
+title: 'virtual mouse',
+description: 'A virtual mouse controlled by hand gestures',
+longDesc: 'A full-featured virtual mouse application.',
+tech: ['python', 'openCV'],
 category: 'design',
 featured: false,
 liveUrl: '#',
 githubUrl: '#'
 }
+];
+
+export const SKILLS = [
+  { name: 'HTML5', level: 'Advanced', icon: '🌐' },
+  { name: 'CSS3', level: 'Advanced', icon: '🎨' },
+  { name: 'JavaScript', level: 'Advanced', icon: '⚡' },
+  { name: 'React', level: 'Intermediate', icon: '⚛️' },
+  { name: 'Python', level: 'Intermediate', icon: '🟢' },
+  { name: 'OpenCV', level: 'beginner', icon: '📷' }
 ];
