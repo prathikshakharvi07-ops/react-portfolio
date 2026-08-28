@@ -34,7 +34,7 @@
 
 .tag {
     background: #e0e7ff; /* Soft blue background */
-    color: #4338ca;      /* Dark blue text */
+    color: #3d30c7;      /* Dark blue text */
     padding: 4px 10px;
     border-radius: 6px;
     font-size: 0.8rem;
@@ -42,7 +42,7 @@
 }
 
 body[data-theme="dark"] .project-card {
-  background: #242424;
+  background: #151414;
   color: #ffffff;
   box-shadow: 0 5px 20px rgba(255,255,255,0.08);
 }
@@ -53,6 +53,6 @@ body[data-theme="dark"] .project-card p {
 }
 
 body[data-theme="dark"] .tag {
-  background: #F18F01;
+  background: #cc7c04;
   color: #ffffff;
 }

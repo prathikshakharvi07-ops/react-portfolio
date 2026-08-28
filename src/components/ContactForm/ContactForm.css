@@ -25,12 +25,12 @@
  transition: border-color 0.3s, box-shadow 0.3s;
 }
 .form-group.invalid label {
- color: #c53030;
+ color: #af2525;
 }
 
 .form-group.invalid input,
 .form-group.invalid textarea {
- border-color: #c53030;
+ border-color: #871010;
 }
 
 .form-group input:focus,
@@ -38,7 +38,7 @@
 .form-group .form-select:focus{
  border-color: var(--primary);
  outline: none;
- box-shadow: 0 0 0 3px rgba(27, 79, 114, 0.2);
+ box-shadow: 0 0 0 3px rgba(34, 126, 188, 0.2);
 }
 
 .form-error {
@@ -49,6 +49,6 @@
 
 .form-success {
  margin-top: 18px;
- color: #1d6a20;
+ color: #19581b;
  font-weight: 600;
 }

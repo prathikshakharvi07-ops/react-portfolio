@@ -140,7 +140,7 @@ body[data-theme="dark"] .nav-links a {
 
 body[data-theme="dark"] .nav-links a:hover,
 body[data-theme="dark"] .nav-links a.active {
-    color: #F18F01;
+    color: #d38106;
 }
 
 
@@ -158,7 +158,7 @@ body[data-theme="dark"] .hero-section {
 
 /* Highlight */
 body[data-theme="dark"] .highlight {
-    color: #F18F01;
+    color: #b67109;
 }
 
 
@@ -171,7 +171,7 @@ body[data-theme="dark"] .skills-section {
 body[data-theme="dark"] .skill-item {
     background: #242424;
     color: #ffffff;
-    border-color: #F18F01;
+    border-color: #ac6e10;
 }
 
 /* GitHub Stats Dark */
